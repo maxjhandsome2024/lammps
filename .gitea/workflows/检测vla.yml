@@ -46,7 +46,7 @@ jobs:
       with:
         path: ${{ env.CCACHE_DIR }}
         key: linux-vla-ccache-${{ github.sha }}
-        restore-keys: linux-vla-ccache-
+        restore-keys: linux-vla-ccache
 	- name: Install cmake
       run: |
         sudo apt-get update
