@@ -51,7 +51,7 @@ jobs:
       uses: https://gitlink.org.cn/actions/setup-cpp@master
       with:
         gcc-version: 'latest'
-    	g++-version: 'latest'
+        g++-version: 'latest'
     - name: Building LAMMPS via CMake
       shell: bash
       run: |
