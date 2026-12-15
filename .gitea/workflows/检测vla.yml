@@ -47,11 +47,11 @@ jobs:
         path: ${{ env.CCACHE_DIR }}
         key: linux-vla-ccache-${{ github.sha }}
         restore-keys: linux-vla-ccache-
-   - name: "安装c和C++环境[setup-cpp-442a706b]"
+    - name: "安装c和C++环境[setup-cpp-442a706b]"
       uses: https://gitlink.org.cn/actions/setup-cpp@master
       with:
         gcc-version: 'latest'
-    	g++-version: 'latest'
+    	  g++-version: 'latest'
     - name: Building LAMMPS via CMake
       shell: bash
       run: |
