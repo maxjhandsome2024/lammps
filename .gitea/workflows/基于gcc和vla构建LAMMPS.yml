@@ -16,7 +16,7 @@ jobs:
         uses: https://gitlink.org.cn/actions/checkout@v4
       - name: "安装扩展依赖[shell-3e9a6a]"
         run: |
-          sudo apt-get update         sudo apt-get install -y ccache \                                 libeigen3-dev \                                 libcurl4-openssl-dev \                                 mold \                                 mpi-default-bin \                                 mpi-default-dev \                                 ninja-build \                                 python3-dev \ 								cmake
+          sudo apt-get update && sudo apt-get install -y ccache libeigen3-dev libcurl4-openssl-dev mold mpi-default-bin mpi-default-dev ninja-build python3-dev cmake
       - name: "创建构建build目录[shell-1f886a2]"
         run: |
           mkdir build
