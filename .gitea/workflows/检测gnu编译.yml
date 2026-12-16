@@ -24,7 +24,8 @@ jobs:
                                 libeigen3-dev \
                                 libcurl4-openssl-dev \
                                 mpi-default-bin \
-                                mpi-default-dev
+                                mpi-default-dev \
+                                cmake
 
     - name: Set up ccache
       uses: https://gitlink.org.cn/actions/cache@v6
