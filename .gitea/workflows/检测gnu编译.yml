@@ -3,7 +3,7 @@ name: "Check legacy GNU Make build"
 on:
   push:
     branches:
-      - develop
+      - master
 jobs:
   build:
     name: Build with GNU Make
