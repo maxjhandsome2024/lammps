@@ -1,0 +1,16 @@
+name: "基于gcc和vla构建LAMMPS"
+on:
+  push:
+    branches:
+      - '*'
+    paths-ignore:
+      - '.gitea/workflows/**'
+      - '.github/workflows/**'
+jobs:
+  job-d77d74d:
+    name: "任务[job-d77d74d]"
+    # 运行环境，这里就是上面定义的多个 os
+    runs-on: 'ubuntu-latest'
+    steps:
+      - name: "克隆代码[checkout-local-7c7cdb]"
+        uses: https://gitlink.org.cn/actions/checkout@v4
