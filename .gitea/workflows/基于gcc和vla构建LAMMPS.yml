@@ -23,7 +23,7 @@ jobs:
       - name: "action缓存[cache-0a07672]"
         uses: https://gitlink.org.cn/actions/cache@v6
         with:
-          path: '${{ env.CCACHE_DIR }}'
+          path: '${{ github.workspace }}/.ccache'
           key: 'linux-vla-ccache-${{ github.sha }}'
           restore-keys: 'linux-vla-ccache-'
       - name: "构建LAMMPS[shell-7eb6cee]"
