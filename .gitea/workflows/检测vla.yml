@@ -4,11 +4,7 @@ name: "Check for Variable Length Arrays"
 on:
   push:
     branches:
-      - develop
-      - maintenance
-  pull_request:
-    branches:
-      - develop
+      - master
 
   workflow_dispatch:
 
@@ -46,7 +42,7 @@ jobs:
       with:
         path: ${{ env.CCACHE_DIR }}
         key: linux-vla-ccache-${{ github.sha }}
-        restore-keys: linux-vla-ccache
+        restore-keys: linux-vla-ccache-
 	- name: Install cmake
       run: |
         sudo apt-get update
