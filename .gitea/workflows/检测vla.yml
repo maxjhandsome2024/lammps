@@ -32,7 +32,8 @@ jobs:
                                 mpi-default-bin \
                                 mpi-default-dev \
                                 ninja-build \
-                                python3-dev
+                                python3-dev \
+                                cmake
 
     - name: Create Build Environment
       run: mkdir build
@@ -43,10 +44,6 @@ jobs:
         path: ${{ env.CCACHE_DIR }}
         key: linux-vla-ccache-${{ github.sha }}
         restore-keys: linux-vla-ccache-
-	- name: Install cmake
-      run: |
-        sudo apt-get update
-        sudo apt-get install -y cmake
     - name: Building LAMMPS via CMake
       shell: bash
       run: |
